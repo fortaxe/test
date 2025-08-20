@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen">
+    <div className="flex flex-col justify-center items-center min-h-screen bg-white">
       <div className="text-center mb-8">
         <h1 className="text-[72px] leading-0 text-[#E1251B]">
           Lorem Ipsum
